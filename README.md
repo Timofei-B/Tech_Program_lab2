@@ -6,10 +6,20 @@
 1. **SQL Injection (SQLi)** — внедрение SQL-кода через параметры запроса.
 2. **OS Command Injection** — внедрение системных команд операционной системы через параметры утилиты `ping`.
 
-<img width="498" height="494" alt="App-attack" src="https://github.com/user-attachments/assets/3370681f-3d0b-486a-acee-510ad503ad85" />
-<img width="551" height="412" alt="App-patch" src="https://github.com/user-attachments/assets/3f29f73a-8828-4c70-a691-3e86a6bb999c" />
-
----
+<table>
+  <tr>
+    <th width="50%" align="center">🔴 До патча (<code>app.py</code> — Уязвимая версия)</th>
+    <th width="50%" align="center">🟢 После патча (<code>app_fix.py</code> — Защищенная версия)</th>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <img alt="App-attack" src="https://github.com/user-attachments/assets/3370681f-3d0b-486a-acee-510ad503ad85" width="100%">
+    </td>
+    <td valign="top" align="center">
+      <img alt="App-patch" src="https://github.com/user-attachments/assets/3f29f73a-8828-4c70-a691-3e86a6bb999c" width="100%">
+    </td>
+  </tr>
+</table>
 
 ## Структура проекта
 
